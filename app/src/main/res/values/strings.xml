@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Test Android App</string>
+    <string name="welcome_message">테스트 앱에 오신 것을 환영합니다!</string>
+    <string name="button_text">클릭하세요</string>
+</resources>
